@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: reviveev-backend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: reviveev-backend
+  template:
+    metadata:
+      labels:
+        app: reviveev-backend
+    spec:
+      containers:
+        - name: backend
+          image: {{ .Values.backend.image }}
+          ports:
+            - containerPort: 8000

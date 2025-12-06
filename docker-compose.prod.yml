@@ -1,0 +1,13 @@
+version: '3.8'
+services:
+  db:
+    image: postgres:15
+  redis:
+    image: redis:7
+  kafka:
+    image: bitnami/kafka:3
+  mosquitto:
+    image: eclipse-mosquitto
+  backend:
+    build: ./backend
+    env_file: ./backend/.env.example

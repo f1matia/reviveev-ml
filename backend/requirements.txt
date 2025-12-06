@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+aioredis
+joblib
+asyncio-mqtt
+python-jose
+passlib[bcrypt]
+paho-mqtt

@@ -1,0 +1,10 @@
+backend:
+  image: reviveev/backend:latest
+frontend:
+  image: reviveev/frontend:latest
+redis:
+  enabled: true
+postgresql:
+  enabled: true
+kafka:
+  enabled: true
